@@ -1,26 +1,14 @@
 [
   {
-    "userUid": "183230181",
+    "userUid": "240839535",
     "taskType": "local",
-    "timestamp": "2026-11-29T09:02:45.660Z",
+    "timestamp": "2026-11-29T09:19:52.955Z",
     "clientType": "chrome-extension",
-    "totalParsed": 2207,
-    "submitted": 2193,
-    "failed": 0,
+    "totalParsed": 2216,
+    "submitted": 2201,
+    "failed": 1,
     "whitelistSkipped": 14,
-    "durationSeconds": 4589,
-    "received_at": "2026-11-29T09:03:06.605065Z"
-  },
-  {
-    "userUid": "244825387",
-    "taskType": "local",
-    "timestamp": "2026-11-29T09:04:19.815Z",
-    "clientType": "chrome-extension",
-    "totalParsed": 989,
-    "submitted": 984,
-    "failed": 0,
-    "whitelistSkipped": 5,
-    "durationSeconds": 10375,
-    "received_at": "2026-11-29T09:04:23.994649Z"
+    "durationSeconds": 22616,
+    "received_at": "2026-11-29T09:20:15.588495Z"
   }
 ]
