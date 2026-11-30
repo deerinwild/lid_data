@@ -556,22 +556,22 @@
     "2026-11-30": {
       "date": "2026-11-30",
       "recordsPath": "archive/reports/2026/11/2026-11-30.json",
-      "reportCount": 233,
+      "reportCount": 234,
       "activeUsers": 99,
-      "totalParsed": 307375,
-      "submitted": 272874,
+      "totalParsed": 309376,
+      "submitted": 273412,
       "failed": 1070,
-      "whitelistSkipped": 6641,
+      "whitelistSkipped": 6682,
       "durationSeconds": 957778,
       "taskTypes": {
         "daily": 25,
         "temp": 0,
-        "local": 208,
+        "local": 209,
         "unknown": 0
       },
       "lastSeenAt": "2026-11-30T21:55:47.568414Z",
-      "updatedAt": "2026-11-30T14:13:50.337925Z"
+      "updatedAt": "2026-11-30T14:13:52.946396Z"
     }
   },
-  "updatedAt": "2026-11-30T14:13:50.337935Z"
+  "updatedAt": "2026-11-30T14:13:52.946410Z"
 }
