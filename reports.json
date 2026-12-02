@@ -1,86 +1,14 @@
 [
   {
-    "userUid": "282632878",
-    "taskType": "local",
-    "timestamp": "2026-12-02T15:55:19.918Z",
-    "clientType": "chrome-extension",
-    "totalParsed": 2273,
-    "submitted": 2231,
-    "failed": 0,
-    "whitelistSkipped": 42,
-    "durationSeconds": 3241,
-    "received_at": "2026-12-02T15:55:38.165132Z"
-  },
-  {
-    "userUid": "276463889",
-    "taskType": "local",
-    "timestamp": "2026-12-02T16:00:26.685Z",
-    "clientType": "chrome-extension",
-    "totalParsed": 2239,
-    "submitted": 1480,
-    "failed": 10,
-    "whitelistSkipped": 42,
-    "durationSeconds": 4064,
-    "received_at": "2026-12-02T16:00:27.204996Z"
-  },
-  {
-    "userUid": "282632878",
+    "userUid": "276650777",
     "taskType": "daily",
-    "timestamp": "2026-12-02T16:07:34.493Z",
-    "clientType": "chrome-extension",
     "totalParsed": 337,
-    "submitted": 331,
-    "failed": 0,
+    "submitted": 330,
+    "failed": 1,
     "whitelistSkipped": 6,
-    "durationSeconds": 373,
-    "received_at": "2026-12-02T16:07:35.652405Z"
-  },
-  {
-    "userUid": "160763235",
-    "taskType": "local",
-    "timestamp": "2026-12-02T16:20:22.922Z",
-    "clientType": "chrome-extension",
-    "totalParsed": 2341,
-    "submitted": 0,
-    "failed": 0,
-    "whitelistSkipped": 42,
-    "durationSeconds": 0,
-    "received_at": "2026-12-02T16:20:23.829455Z"
-  },
-  {
-    "userUid": "160763235",
-    "taskType": "local",
-    "timestamp": "2026-12-02T16:23:01.272Z",
-    "clientType": "chrome-extension",
-    "totalParsed": 2341,
-    "submitted": 1200,
-    "failed": 1099,
-    "whitelistSkipped": 42,
-    "durationSeconds": 158,
-    "received_at": "2026-12-02T16:23:01.415975Z"
-  },
-  {
-    "userUid": "179150166",
-    "taskType": "local",
-    "timestamp": "2026-12-02T16:29:08.876Z",
-    "clientType": "chrome-extension",
-    "totalParsed": 2372,
-    "submitted": 1595,
-    "failed": 14,
-    "whitelistSkipped": 42,
-    "durationSeconds": 17260,
-    "received_at": "2026-12-02T16:29:05.999886Z"
-  },
-  {
-    "userUid": "179150166",
-    "taskType": "local",
-    "timestamp": "2026-12-02T16:29:08.879Z",
-    "clientType": "chrome-extension",
-    "totalParsed": 2372,
-    "submitted": 1595,
-    "failed": 14,
-    "whitelistSkipped": 42,
-    "durationSeconds": 0,
-    "received_at": "2026-12-02T16:29:08.529974Z"
+    "durationSeconds": 4214,
+    "timestamp": "2026-12-03T01:23:21.704360",
+    "clientType": "android-apk",
+    "received_at": "2026-12-02T17:23:39.826528Z"
   }
 ]
