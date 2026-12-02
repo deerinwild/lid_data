@@ -1,38 +1,14 @@
 [
   {
-    "userUid": "276650777",
+    "userUid": "201603518",
     "taskType": "daily",
     "totalParsed": 337,
-    "submitted": 330,
-    "failed": 1,
+    "submitted": 273,
+    "failed": 58,
     "whitelistSkipped": 6,
-    "durationSeconds": 4214,
-    "timestamp": "2026-12-03T01:23:21.704360",
+    "durationSeconds": 14194,
+    "timestamp": "2026-12-03T05:27:02.474465",
     "clientType": "android-apk",
-    "received_at": "2026-12-02T17:23:39.826528Z"
-  },
-  {
-    "userUid": "285618758",
-    "taskType": "daily",
-    "totalParsed": 337,
-    "submitted": 329,
-    "failed": 2,
-    "whitelistSkipped": 6,
-    "durationSeconds": 4437,
-    "timestamp": "2026-12-03T01:33:38.345635",
-    "clientType": "android-apk",
-    "received_at": "2026-12-02T17:33:39.418023Z"
-  },
-  {
-    "userUid": "270984146",
-    "taskType": "daily",
-    "timestamp": "2026-12-02T17:48:15.634Z",
-    "clientType": "chrome-extension",
-    "totalParsed": 275,
-    "submitted": 132,
-    "failed": 0,
-    "whitelistSkipped": 2,
-    "durationSeconds": 0,
-    "received_at": "2026-12-02T17:48:16.067252Z"
+    "received_at": "2026-12-02T21:27:22.919326Z"
   }
 ]
