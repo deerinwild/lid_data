@@ -1,62 +1,14 @@
 [
   {
-    "userUid": "276658128",
+    "userUid": "288236839",
     "taskType": "local",
-    "timestamp": "2026-12-02T11:44:02.883Z",
+    "timestamp": "2026-12-02T12:26:28.206Z",
     "clientType": "chrome-extension",
-    "totalParsed": 2392,
-    "submitted": 2350,
-    "failed": 0,
+    "totalParsed": 2327,
+    "submitted": 2275,
+    "failed": 29,
     "whitelistSkipped": 42,
-    "durationSeconds": 5432,
-    "received_at": "2026-12-02T11:44:25.666977Z"
-  },
-  {
-    "userUid": "231425470",
-    "taskType": "local",
-    "timestamp": "2026-12-02T11:49:24.962Z",
-    "clientType": "chrome-extension",
-    "totalParsed": 2401,
-    "submitted": 2317,
-    "failed": 2,
-    "whitelistSkipped": 42,
-    "durationSeconds": 25048,
-    "received_at": "2026-12-02T11:49:25.199128Z"
-  },
-  {
-    "userUid": "231425470",
-    "taskType": "local",
-    "timestamp": "2026-12-02T11:49:24.964Z",
-    "clientType": "chrome-extension",
-    "totalParsed": 2401,
-    "submitted": 2317,
-    "failed": 2,
-    "whitelistSkipped": 42,
-    "durationSeconds": 0,
-    "received_at": "2026-12-02T11:49:27.521559Z"
-  },
-  {
-    "userUid": "147491389",
-    "taskType": "local",
-    "timestamp": "2026-12-02T11:59:49.293Z",
-    "clientType": "chrome-extension",
-    "totalParsed": 1942,
-    "submitted": 1911,
-    "failed": 0,
-    "whitelistSkipped": 31,
-    "durationSeconds": 2073,
-    "received_at": "2026-12-02T11:59:45.990007Z"
-  },
-  {
-    "userUid": "251714159",
-    "taskType": "local",
-    "timestamp": "2026-12-02T12:03:51.418Z",
-    "clientType": "chrome-extension",
-    "totalParsed": 2393,
-    "submitted": 2340,
-    "failed": 22,
-    "whitelistSkipped": 42,
-    "durationSeconds": 7044,
-    "received_at": "2026-12-02T12:03:55.051880Z"
+    "durationSeconds": 3677,
+    "received_at": "2026-12-02T12:26:28.747043Z"
   }
 ]
