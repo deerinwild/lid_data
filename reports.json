@@ -1462,5 +1462,17 @@
     "whitelistSkipped": 2,
     "durationSeconds": 12535,
     "received_at": "2026-12-08T06:54:43.970702Z"
+  },
+  {
+    "userUid": "283398724",
+    "taskType": "daily",
+    "totalParsed": 257,
+    "submitted": 251,
+    "failed": 1,
+    "whitelistSkipped": 5,
+    "durationSeconds": 3841,
+    "timestamp": "2026-12-08T15:00:12.665449",
+    "clientType": "android-apk",
+    "received_at": "2026-12-08T07:00:16.925375Z"
   }
 ]
