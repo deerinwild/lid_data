@@ -248,7 +248,26 @@
       },
       "lastSeenAt": "2026-12-13T23:46:16.760719Z",
       "updatedAt": "2026-12-13T15:46:44.665315Z"
+    },
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "recordsPath": "archive/reports/2026/12/2026-12-14.json",
+      "reportCount": 1,
+      "activeUsers": 1,
+      "totalParsed": 273,
+      "submitted": 272,
+      "failed": 1,
+      "whitelistSkipped": 0,
+      "durationSeconds": 4183,
+      "taskTypes": {
+        "daily": 1,
+        "temp": 0,
+        "local": 0,
+        "unknown": 0
+      },
+      "lastSeenAt": "2026-12-14T00:11:04.909891Z",
+      "updatedAt": "2026-12-13T16:11:32.853767Z"
     }
   },
-  "updatedAt": "2026-12-13T15:46:44.665325Z"
+  "updatedAt": "2026-12-13T16:11:32.853775Z"
 }
