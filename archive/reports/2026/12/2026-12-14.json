@@ -1774,5 +1774,17 @@
     "timestamp": "2026-12-14T15:19:21.521551",
     "clientType": "android-apk",
     "received_at": "2026-12-14T07:19:22.074190Z"
+  },
+  {
+    "userUid": "275714057",
+    "taskType": "local",
+    "timestamp": "2026-12-14T07:19:28.861Z",
+    "clientType": "chrome-extension",
+    "totalParsed": 27,
+    "submitted": 27,
+    "failed": 0,
+    "whitelistSkipped": 0,
+    "durationSeconds": 231,
+    "received_at": "2026-12-14T07:19:29.048311Z"
   }
 ]
