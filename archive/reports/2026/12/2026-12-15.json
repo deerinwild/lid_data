@@ -526,5 +526,17 @@
     "whitelistSkipped": 0,
     "durationSeconds": 0,
     "received_at": "2026-12-15T02:57:06.305357Z"
+  },
+  {
+    "userUid": "283372301",
+    "taskType": "local",
+    "timestamp": "2026-12-15T03:00:01.225Z",
+    "clientType": "chrome-extension",
+    "totalParsed": 1632,
+    "submitted": 1623,
+    "failed": 5,
+    "whitelistSkipped": 4,
+    "durationSeconds": 4061,
+    "received_at": "2026-12-15T03:00:01.853421Z"
   }
 ]
