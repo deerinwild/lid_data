@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T15:57:01.921397Z",
-  "latestDate": "2026-12-19",
+  "updatedAt": "2026-12-19T16:04:24.400213Z",
+  "latestDate": "2026-12-20",
   "latestMonth": "2026-12",
-  "latestRecordsPath": "archive/reports/2026/12/2026-12-19.json",
+  "latestRecordsPath": "archive/reports/2026/12/2026-12-20.json",
   "latestSummaryPath": "archive/summary/2026/2026-12.json",
   "days": [
+    {
+      "date": "2026-12-20",
+      "month": "2026-12",
+      "recordsPath": "archive/reports/2026/12/2026-12-20.json",
+      "summaryPath": "archive/summary/2026/2026-12.json",
+      "updatedAt": "2026-12-19T16:04:24.399222Z",
+      "reportCount": 1,
+      "activeUsers": 1,
+      "totalParsed": 656,
+      "submitted": 655,
+      "failed": 1,
+      "whitelistSkipped": 0,
+      "lastSeenAt": "2026-12-19T16:04:23.758281Z"
+    },
     {
       "date": "2026-12-19",
       "month": "2026-12",
@@ -1251,20 +1265,6 @@
       "failed": 27344,
       "whitelistSkipped": 1782,
       "lastSeenAt": "2026-09-22T23:44:31.141136Z"
-    },
-    {
-      "date": "2026-09-21",
-      "month": "2026-09",
-      "recordsPath": "archive/reports/2026/09/2026-09-21.json",
-      "summaryPath": "archive/summary/2026/2026-09.json",
-      "updatedAt": "2026-09-21T15:58:30.575724Z",
-      "reportCount": 780,
-      "activeUsers": 224,
-      "totalParsed": 952205,
-      "submitted": 494319,
-      "failed": 47072,
-      "whitelistSkipped": 8519,
-      "lastSeenAt": "2026-09-21T23:55:58.984545Z"
     }
   ]
 }
