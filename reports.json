@@ -1,38 +1,14 @@
 [
   {
-    "userUid": "283517634",
-    "taskType": "local",
-    "timestamp": "2026-12-21T16:36:08.959Z",
-    "clientType": "chrome-extension",
-    "totalParsed": 2193,
-    "submitted": 2187,
-    "failed": 0,
-    "whitelistSkipped": 6,
-    "durationSeconds": 3854,
-    "received_at": "2026-12-21T16:36:10.485238Z"
-  },
-  {
-    "userUid": "183230181",
-    "taskType": "local",
-    "timestamp": "2026-12-21T16:37:24.365Z",
-    "clientType": "chrome-extension",
-    "totalParsed": 2198,
-    "submitted": 2192,
-    "failed": 0,
-    "whitelistSkipped": 6,
-    "durationSeconds": 0,
-    "received_at": "2026-12-21T16:37:19.478843Z"
-  },
-  {
-    "userUid": "287781096",
-    "taskType": "local",
-    "timestamp": "2026-12-21T16:46:18.438Z",
-    "clientType": "chrome-extension",
-    "totalParsed": 2297,
-    "submitted": 2291,
-    "failed": 0,
-    "whitelistSkipped": 6,
-    "durationSeconds": 4750,
-    "received_at": "2026-12-21T16:46:28.183932Z"
+    "userUid": "279414422",
+    "taskType": "daily",
+    "totalParsed": 787,
+    "submitted": 784,
+    "failed": 3,
+    "whitelistSkipped": 0,
+    "durationSeconds": 10030,
+    "timestamp": "2026-12-22T02:57:41.246993",
+    "clientType": "android-apk",
+    "received_at": "2026-12-21T18:58:03.859817Z"
   }
 ]
