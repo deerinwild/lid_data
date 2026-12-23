@@ -424,22 +424,22 @@
     "2026-12-23": {
       "date": "2026-12-23",
       "recordsPath": "archive/reports/2026/12/2026-12-23.json",
-      "reportCount": 17,
+      "reportCount": 18,
       "activeUsers": 8,
-      "totalParsed": 30166,
-      "submitted": 28005,
+      "totalParsed": 32142,
+      "submitted": 29977,
       "failed": 62,
-      "whitelistSkipped": 57,
+      "whitelistSkipped": 61,
       "durationSeconds": 64519,
       "taskTypes": {
         "daily": 3,
         "temp": 0,
-        "local": 14,
+        "local": 15,
         "unknown": 0
       },
       "lastSeenAt": "2026-12-23T08:10:33.714494Z",
-      "updatedAt": "2026-12-23T00:12:11.281975Z"
+      "updatedAt": "2026-12-23T00:12:13.782978Z"
     }
   },
-  "updatedAt": "2026-12-23T00:12:11.281984Z"
+  "updatedAt": "2026-12-23T00:12:13.782985Z"
 }
