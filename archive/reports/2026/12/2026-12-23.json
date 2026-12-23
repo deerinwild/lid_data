@@ -1330,5 +1330,17 @@
     "timestamp": "2026-12-23T14:27:51.714711",
     "clientType": "android-apk",
     "received_at": "2026-12-23T06:27:52.345312Z"
+  },
+  {
+    "userUid": "",
+    "taskType": "daily",
+    "totalParsed": 333,
+    "submitted": 0,
+    "failed": 4,
+    "whitelistSkipped": 10,
+    "durationSeconds": 5,
+    "timestamp": "2026-12-23T14:28:14.766082",
+    "clientType": "android-apk",
+    "received_at": "2026-12-23T06:28:15.479729Z"
   }
 ]
