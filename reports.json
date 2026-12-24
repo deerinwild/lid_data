@@ -1,74 +1,14 @@
 [
   {
-    "userUid": "275848324",
-    "taskType": "local",
-    "timestamp": "2026-12-24T15:52:47.326Z",
-    "clientType": "chrome-extension",
-    "totalParsed": 4053,
-    "submitted": 7863,
-    "failed": 181,
-    "whitelistSkipped": 17,
-    "durationSeconds": 85013,
-    "received_at": "2026-12-24T15:53:08.641211Z"
-  },
-  {
-    "userUid": "275848324",
-    "taskType": "local",
-    "timestamp": "2026-12-24T15:52:43.133Z",
-    "clientType": "chrome-extension",
-    "totalParsed": 4053,
-    "submitted": 7863,
-    "failed": 110,
-    "whitelistSkipped": 17,
-    "durationSeconds": 85009,
-    "received_at": "2026-12-24T15:53:16.053257Z"
-  },
-  {
-    "userUid": "282632878",
-    "taskType": "local",
-    "timestamp": "2026-12-24T15:56:31.684Z",
-    "clientType": "chrome-extension",
-    "totalParsed": 3991,
-    "submitted": 3962,
+    "userUid": "282697103",
+    "taskType": "daily",
+    "totalParsed": 263,
+    "submitted": 242,
     "failed": 5,
-    "whitelistSkipped": 24,
-    "durationSeconds": 9727,
-    "received_at": "2026-12-24T15:56:35.207798Z"
-  },
-  {
-    "userUid": "287061660",
-    "taskType": "daily",
-    "totalParsed": 350,
-    "submitted": 336,
-    "failed": 0,
-    "whitelistSkipped": 14,
-    "durationSeconds": 4411,
-    "timestamp": "2026-12-25T00:08:38.443183",
-    "clientType": "android-apk",
-    "received_at": "2026-12-24T16:08:39.753664Z"
-  },
-  {
-    "userUid": "250130299",
-    "taskType": "daily",
-    "totalParsed": 363,
-    "submitted": 339,
-    "failed": 8,
     "whitelistSkipped": 16,
-    "durationSeconds": 4755,
-    "timestamp": "2026-12-25T00:10:31.663149",
+    "durationSeconds": 3317,
+    "timestamp": "2026-12-25T00:45:43.656750",
     "clientType": "android-apk",
-    "received_at": "2026-12-24T16:10:33.680871Z"
-  },
-  {
-    "userUid": "124396781",
-    "taskType": "daily",
-    "totalParsed": 274,
-    "submitted": 252,
-    "failed": 1,
-    "whitelistSkipped": 21,
-    "durationSeconds": 3875,
-    "timestamp": "2026-12-25T00:17:13.931282",
-    "clientType": "android-apk",
-    "received_at": "2026-12-24T16:17:15.949752Z"
+    "received_at": "2026-12-24T16:46:07.513627Z"
   }
 ]
