@@ -1,24 +1,38 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T17:15:24.032069Z",
-  "latestDate": "2026-12-30",
+  "updatedAt": "2027-01-02T12:54:13.801944Z",
+  "latestDate": "2026-12-31",
   "latestMonth": "2026-12",
-  "latestRecordsPath": "archive/reports/2026/12/2026-12-30.json",
+  "latestRecordsPath": "archive/reports/2026/12/2026-12-31.json",
   "latestSummaryPath": "archive/summary/2026/2026-12.json",
   "days": [
+    {
+      "date": "2026-12-31",
+      "month": "2026-12",
+      "recordsPath": "archive/reports/2026/12/2026-12-31.json",
+      "summaryPath": "archive/summary/2026/2026-12.json",
+      "updatedAt": "2027-01-02T12:54:13.801385Z",
+      "reportCount": 190,
+      "activeUsers": 81,
+      "totalParsed": 0,
+      "submitted": 396259,
+      "failed": 0,
+      "whitelistSkipped": 0,
+      "lastSeenAt": "2026-12-31T15:27:39Z"
+    },
     {
       "date": "2026-12-30",
       "month": "2026-12",
       "recordsPath": "archive/reports/2026/12/2026-12-30.json",
       "summaryPath": "archive/summary/2026/2026-12.json",
-      "updatedAt": "2026-12-29T17:15:24.030645Z",
-      "reportCount": 11,
-      "activeUsers": 8,
+      "updatedAt": "2027-01-02T12:54:13.795081Z",
+      "reportCount": 219,
+      "activeUsers": 97,
       "totalParsed": 35012,
-      "submitted": 38750,
+      "submitted": 350448,
       "failed": 1332,
       "whitelistSkipped": 754,
-      "lastSeenAt": "2026-12-30T00:22:12.705465Z"
+      "lastSeenAt": "2026-12-30T15:23:41Z"
     },
     {
       "date": "2026-12-29",
@@ -1251,20 +1265,6 @@
       "failed": 5817,
       "whitelistSkipped": 2288,
       "lastSeenAt": "2026-10-03T22:56:56.604263Z"
-    },
-    {
-      "date": "2026-10-02",
-      "month": "2026-10",
-      "recordsPath": "archive/reports/2026/10/2026-10-02.json",
-      "summaryPath": "archive/summary/2026/2026-10.json",
-      "updatedAt": "2026-10-02T15:48:16.414818Z",
-      "reportCount": 92,
-      "activeUsers": 46,
-      "totalParsed": 158559,
-      "submitted": 99123,
-      "failed": 13524,
-      "whitelistSkipped": 4626,
-      "lastSeenAt": "2026-10-02T23:47:50.309542Z"
     }
   ]
 }
