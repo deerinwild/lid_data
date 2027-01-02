@@ -557,10 +557,10 @@
     "2026-12-30": {
       "date": "2026-12-30",
       "recordsPath": "archive/reports/2026/12/2026-12-30.json",
-      "reportCount": 11,
-      "activeUsers": 8,
+      "reportCount": 219,
+      "activeUsers": 97,
       "totalParsed": 35012,
-      "submitted": 38750,
+      "submitted": 350448,
       "failed": 1332,
       "whitelistSkipped": 754,
       "durationSeconds": 99679,
@@ -568,11 +568,30 @@
         "daily": 1,
         "temp": 0,
         "local": 10,
-        "unknown": 0
+        "unknown": 208
       },
-      "lastSeenAt": "2026-12-30T00:22:12.705465Z",
-      "updatedAt": "2026-12-29T17:15:24.030645Z"
+      "lastSeenAt": "2026-12-30T15:23:41Z",
+      "updatedAt": "2027-01-02T12:54:13.795081Z"
+    },
+    "2026-12-31": {
+      "date": "2026-12-31",
+      "recordsPath": "archive/reports/2026/12/2026-12-31.json",
+      "reportCount": 190,
+      "activeUsers": 81,
+      "totalParsed": 0,
+      "submitted": 396259,
+      "failed": 0,
+      "whitelistSkipped": 0,
+      "durationSeconds": 0,
+      "taskTypes": {
+        "daily": 0,
+        "temp": 0,
+        "local": 0,
+        "unknown": 190
+      },
+      "lastSeenAt": "2026-12-31T15:27:39Z",
+      "updatedAt": "2027-01-02T12:54:13.801385Z"
     }
   },
-  "updatedAt": "2026-12-29T17:15:24.030655Z"
+  "updatedAt": "2027-01-02T12:54:13.801388Z"
 }
